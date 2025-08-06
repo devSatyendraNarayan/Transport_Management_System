@@ -1,0 +1,50 @@
+# # editorconfig.org
+
+# root = true
+
+# [*]
+# charset = utf-8
+# end_of_line = lf
+# indent_size = 2
+# indent_style = space
+# insert_final_newline = true
+# trim_trailing_whitespace = true
+
+# [*.md]
+# trim_trailing_whitespace = false
+
+
+# top-level EditorConfig file
+root = true
+
+# General settings for all files
+[*]
+charset = utf-8
+end_of_line = lf
+indent_size = 2
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# Markdown files: do not trim trailing whitespace
+[*.md]
+trim_trailing_whitespace = false
+
+# JavaScript files: use 4 spaces for indentation
+[*.js]
+indent_size = 4
+
+# HTML files: use 2 spaces for indentation
+[*.html]
+indent_size = 2
+
+# CSS files: use 2 spaces for indentation
+[*.css]
+indent_size = 2
+
+# Python files: use 4 spaces for indentation
+[*.py]
+indent_size = 4
+
+# JSON files: no special settings (inherited from general settings)
+[*.json]
